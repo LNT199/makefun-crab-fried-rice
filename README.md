@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/LNT199/makefun-crab-fried-rice/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 [![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/LNT199/makefun-crab-fried-rice/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 
-A seriously upgraded fried rice recipe: Saigon garlic-butter crab with fish sauce, lime and crisp garlic, built from one bowl of plain day-old rice.
-Exact amounts, heat and times, two variations and three tips keep the grains separate, smoky and never soggy.
+A seriously upgraded fried rice recipe: Saigon lemongrass crab with a fish-sauce caramel, lime finish and crisp garlic, built from one bowl of plain day-old rice.
+Heat and times on every step, two variations and three tips keep the grains separate, smoky and never soggy.
 
 ## Run it
 
